@@ -1,0 +1,51 @@
+{
+  "name": "evm-event-listener",
+  "version": "1.0.0",
+  "description": "Efficient and reliable event listener for EVM-compatible smart contracts using Ethers.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --recursive --exit",
+    "coverage": "nyc --all npm test",
+    "coveralls": "nyc npm test && nyc report --reporter=text-lcov | coveralls",
+    "lint": "eslint --ignore-path .gitignore .",
+    "lint:fix": "eslint --ignore-path .gitignore . --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prabinbaral77/EVM-Event-Listener.git"
+  },
+  "keywords": [
+    "ethereum",
+    "events",
+    "listener",
+    "solidity",
+    "logs",
+    "contracts",
+    "ethers",
+    "evm"
+  ],
+  "author": {
+    "name": "Prabin Baral (QuantaPulse)",
+    "email": "prabin.baral00@gmail.com"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Prabinbaral77/EVM-Event-Listener/issues"
+  },
+  "homepage": "https://github.com/Prabinbaral77/EVM-Event-Listener#readme",
+  "dependencies": {
+    "eth-log-parser": "^0.1.0",
+    "ethers": "^6.15.0",
+    "p-limit": "^3.0.1",
+    "safe-memory-cache": "^2.0.0"
+  },
+  "devDependencies": {
+    "chai": "^4.2.0",
+    "chai-as-promised": "^7.1.1",
+    "coveralls": "^3.1.0",
+    "eslint": "^7.2.0",
+    "mocha": "^8.0.1",
+    "nyc": "^15.1.0",
+    "sinon": "^9.0.2"
+  }
+}
