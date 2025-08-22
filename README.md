@@ -54,7 +54,7 @@ npm install evm-event-listener
 
 ```js
 import { ethers } from 'ethers';
-import EthereumEvents from 'eevm-event-listener';
+import EthereumEvents from 'evm-event-listener';
 
 const ERC20_ABI = /* ABI for ERC20 token contract */;
 const PROVIDER = /* Your provider (e.g. geth, Infura) */;
